@@ -10,8 +10,6 @@ build/
 out/
 
 # Environment files
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -28,7 +26,6 @@ yarn-error.log*
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -44,3 +41,4 @@ coverage/
 *.pem
 *.key
 .cache/
+config.bat
