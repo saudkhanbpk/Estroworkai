@@ -4,8 +4,8 @@
   "description": "AI IDE Platform Backend - Container orchestration and AI agent management",
   "main": "src/index.js",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "nodemon src/index.js",
+    "start": "node init && node src/index.js",
+    "dev": "node init && nodemon src/index.js",
     "seed": "node src/scripts/seed.js",
     "test": "jest",
     "lint": "eslint src/"
